@@ -2,3 +2,7 @@
 terraform.tfstate
 *.tfstate*
 ansible.log
+.terraform/
+terraform.tfstate
+*.tfstate*
+ansible.log
