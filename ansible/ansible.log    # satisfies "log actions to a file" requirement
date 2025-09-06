@@ -1,0 +1,45 @@
+2025-09-05 19:53:38,824 p=96558 u=hemasreemunagapati n=ansible INFO| ec2 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: hostname contains invalid characters",
+    "unreachable": true
+}
+2025-09-05 20:01:06,495 p=96821 u=hemasreemunagapati n=ansible INFO| ec2 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: no such identity: /Users/hemasreemunagapati/.ssh/<your_key>.pem: No such file or directory\r\nubuntu@98.81.1.155: Permission denied (publickey).",
+    "unreachable": true
+}
+2025-09-05 20:11:08,007 p=97134 u=hemasreemunagapati n=ansible INFO| ec2 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: no such identity: /Users/hemasreemunagapati/.ssh/your_key.pem: No such file or directory\r\nubuntu@98.81.1.155: Permission denied (publickey).",
+    "unreachable": true
+}
+2025-09-05 20:17:01,227 p=97302 u=hemasreemunagapati n=ansible WARNING| [WARNING]: Platform linux on host ec2 is using the discovered Python interpreter at /usr/bin/python3.12, but future
+installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.18/reference_appendices/interpreter_discovery.html for more information.
+
+2025-09-05 20:17:01,229 p=97302 u=hemasreemunagapati n=ansible INFO| ec2 | SUCCESS => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python3.12"
+    },
+    "changed": false,
+    "ping": "pong"
+}
+2025-09-05 20:17:39,539 p=97411 u=hemasreemunagapati n=ansible INFO| PLAY [Configure Nginx] *********************************************************************************************
+2025-09-05 20:17:39,543 p=97411 u=hemasreemunagapati n=ansible INFO| TASK [Gathering Facts] *********************************************************************************************
+2025-09-05 20:17:42,165 p=97411 u=hemasreemunagapati n=ansible WARNING| [WARNING]: Platform linux on host ec2 is using the discovered Python interpreter at /usr/bin/python3.12, but future
+installation of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-core/2.18/reference_appendices/interpreter_discovery.html for more information.
+
+2025-09-05 20:17:42,165 p=97411 u=hemasreemunagapati n=ansible INFO| ok: [ec2]
+2025-09-05 20:17:42,169 p=97411 u=hemasreemunagapati n=ansible INFO| TASK [Update apt cache] ********************************************************************************************
+2025-09-05 20:17:52,042 p=97411 u=hemasreemunagapati n=ansible INFO| changed: [ec2]
+2025-09-05 20:17:52,050 p=97411 u=hemasreemunagapati n=ansible INFO| TASK [Install Nginx] ***********************************************************************************************
+2025-09-05 20:17:54,193 p=97411 u=hemasreemunagapati n=ansible INFO| ok: [ec2]
+2025-09-05 20:17:54,201 p=97411 u=hemasreemunagapati n=ansible INFO| TASK [Copy nginx.conf] *********************************************************************************************
+2025-09-05 20:17:57,039 p=97411 u=hemasreemunagapati n=ansible INFO| changed: [ec2]
+2025-09-05 20:17:57,047 p=97411 u=hemasreemunagapati n=ansible INFO| TASK [Ensure Nginx enabled and running] ****************************************************************************
+2025-09-05 20:17:58,725 p=97411 u=hemasreemunagapati n=ansible INFO| ok: [ec2]
+2025-09-05 20:17:58,737 p=97411 u=hemasreemunagapati n=ansible INFO| RUNNING HANDLER [Restart nginx] ************************************************************************************
+2025-09-05 20:18:00,341 p=97411 u=hemasreemunagapati n=ansible INFO| changed: [ec2]
+2025-09-05 20:18:00,343 p=97411 u=hemasreemunagapati n=ansible INFO| PLAY RECAP *********************************************************************************************************
+2025-09-05 20:18:00,343 p=97411 u=hemasreemunagapati n=ansible INFO| ec2                        : ok=6    changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
